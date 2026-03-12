@@ -46,18 +46,18 @@ Originally designed for Blender 4.5, this version has been **updated by Somjitki
 
 ## 🛠️ Installation
 
-### Easy Installation (No External Downloads Needed)
+### Standard Installation
 
 1. **Download the GAOLIB Blender 5 zip package**
 2. **Open Blender 5+**
 3. **Go to** `Edit > Preferences > Add-ons`
 4. **Click** `Install...` and select the downloaded zip file
 5. **Enable** the add-on by checking the box next to "GAOLIB Blender 5"
-6. **No dependency installation required** - everything is included!
+6. **Install Dependencies**: The addon will automatically download required dependencies (PySide6, imageio) during first run
 
 ### Verification
 
-After installation, open the GAOLIB panel from the 3D Viewport (N-panel) to confirm everything is working properly.
+After installation, open the GAOLIB panel from the 3D Viewport (N-panel). The addon will automatically download and install any required dependencies.
 
 ## 🎯 Usage
 
@@ -85,9 +85,6 @@ After installation, open the GAOLIB panel from the 3D Viewport (N-panel) to conf
 ```
 GAOLIB_Blender5/
 ├── __init__.py              # Main addon registration
-├── _deps/                   # Embedded dependencies (PySide6, imageio)
-│   └── site-packages/
-│       └── PySide6/        # Complete Qt/PySide6 framework
 ├── LICENSE                  # License information
 ├── README.md               # This documentation
 └── .gitignore              # Git exclusion rules
@@ -95,8 +92,9 @@ GAOLIB_Blender5/
 
 ## 🔧 Technical Details
 
-### Dependencies Included
+### Dependencies Required
 
+The addon automatically downloads and manages these dependencies:
 - **PySide6 6.6.1**: Complete Qt framework for UI
 - **imageio**: Image processing library
 - **All required Qt components**: Full Qt6 framework with all modules
